@@ -1,4 +1,4 @@
-package com.jerry.employeemanagement.dto;
+package com.jerry.employeemanagement.dto.request;
 
 import jakarta.validation.constraints.*;
 import java.math.BigDecimal;

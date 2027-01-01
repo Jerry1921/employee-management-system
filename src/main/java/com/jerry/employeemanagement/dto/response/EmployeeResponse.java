@@ -1,4 +1,4 @@
-package com.jerry.employeemanagement.dto;
+package com.jerry.employeemanagement.dto.response;
 
 import java.math.BigDecimal;
 

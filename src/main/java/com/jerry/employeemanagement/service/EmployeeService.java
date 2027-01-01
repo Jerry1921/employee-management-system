@@ -1,7 +1,7 @@
 package com.jerry.employeemanagement.service;
 
-import com.jerry.employeemanagement.dto.EmployeeRequest;
-import com.jerry.employeemanagement.dto.EmployeeResponse;
+import com.jerry.employeemanagement.dto.request.EmployeeRequest;
+import com.jerry.employeemanagement.dto.response.EmployeeResponse;
 
 import java.util.List;
 
